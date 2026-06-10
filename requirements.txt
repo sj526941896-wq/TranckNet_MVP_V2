@@ -1,0 +1,12 @@
+# 核心依赖
+gradio>=4.0
+opencv-python>=4.8
+numpy>=1.24
+Pillow>=10.0
+
+# 模型推理 (TrackNetV2, 跑预标注用)
+# 注意: M3 用 MPS 后端, 需 torch>=2.0
+# 装 CPU 版 (M3 / 5600): pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# 装 GPU 版 (5080):       pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch>=2.0
+torchvision>=0.15
